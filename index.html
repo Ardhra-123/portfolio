@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Ardhra Ashtamoorthy KM — Student & Aspiring Software Developer. Building innovative applications that solve real-world problems." />
+  <meta name="keywords" content="Ardhra Ashtamoorthy, developer, student, Python, Java, C, portfolio" />
+  <meta property="og:title" content="Ardhra Ashtamoorthy KM — Aspiring Software Developer" />
+  <meta property="og:description"
+    content="Student & Aspiring Software Developer passionate about building innovative applications." />
+  <meta property="og:type" content="website" />
+  <meta name="author" content="Ardhra Ashtamoorthy KM" />
+  <title>Ardhra Ashtamoorthy KM — Aspiring Software Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS -->
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- 3D Canvas Background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Particles -->
+  <div id="particles-js"></div>
+
+  <!-- ============================== NAVBAR ============================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-accent">&lt;</span>Ardhra<span class="logo-accent">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-link">Open to Opportunities</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================== HERO ============================== -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span class="badge-dot"></span>
+        <span>Open to Opportunities</span>
+      </div>
+      <p class="hero-greeting" id="heroGreeting">Hello World, I'm</p>
+      <h1 class="hero-name" id="heroName">
+        Ardhra<br />
+        <span class="name-accent">Ashtamoorthy KM</span>
+      </h1>
+      <div class="hero-tagline" id="heroTagline">
+        <span class="tagline-label">I'm a </span>
+        <span id="typed-role" class="typed-role"></span>
+        <span class="typed-cursor-blink">|</span>
+      </div>
+      <p class="hero-bio" id="heroBio">
+        Passionate about building innovative applications that solve real-world problems and improve people's lives —
+        one line of code at a time.
+      </p>
+      <div class="hero-cta" id="heroCta">
+        <a href="#projects" class="btn btn-primary" id="btnWork">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost" id="btnContact">
+          <span>Say Hello</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-socials" id="heroSocials">
+        <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="hero-social" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ardhra-ashtamoorthy-km-438892356" target="_blank" rel="noopener"
+          class="hero-social" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:ardhraashtamoorthy25@gmail.com" class="hero-social" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <div class="hero-social-line"></div>
+      </div>
+    </div>
+
+    <!-- Floating decorative chips -->
+    <div class="hero-chips">
+      <div class="chip chip-1" id="chip1"><i class="fab fa-python"></i> Python</div>
+      <div class="chip chip-2" id="chip2"><i class="fas fa-code"></i> C / Java</div>
+      <div class="chip chip-3" id="chip3"><i class="fas fa-seedling"></i> Agri AI</div>
+      <div class="chip chip-4" id="chip4"><i class="fas fa-heart-pulse"></i> Care4HIV</div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-cue" id="scrollCue">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================== ABOUT ============================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-tag">About Me</div>
+      <h2 class="section-title">
+        The Story <span class="highlight">Behind the Code</span>
+      </h2>
+
+      <div class="about-grid">
+        <!-- Image -->
+        <div class="about-img-side">
+          <div class="about-img-wrap">
+            <div class="img-glow-ring"></div>
+            <div class="img-frame">
+              <img src="profile.png" alt="Ardhra Ashtamoorthy KM" class="profile-photo" />
+            </div>
+            <div class="img-badge top-right">
+              <i class="fas fa-graduation-cap"></i>
+              <span>CS Student</span>
+            </div>
+            <div class="img-badge bottom-left">
+              <i class="fas fa-rocket"></i>
+              <span>3 Projects Built</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-text-side">
+          <h3 class="about-heading">Passionate Student. Problem Solver. Code Enthusiast.</h3>
+          <p class="about-para">
+            I'm <strong>Ardhra Ashtamoorthy KM</strong>, a passionate student with a deep interest in software
+            development and technology. I love turning complex ideas into clean, functional applications that make a
+            difference in the real world.
+          </p>
+          <p class="about-para">
+            From building health-awareness platforms like <em>Care4HIV</em> to AI-powered agricultural tools like
+            <em>Agri Vision AI</em>, I enjoy working at the intersection of technology and social impact. I'm
+            continuously learning new programming languages and technologies to grow as a developer.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-code"></i></div>
+              <div>
+                <span class="hl-number">3+</span>
+                <span class="hl-label">Languages</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-layer-group"></i></div>
+              <div>
+                <span class="hl-number">3</span>
+                <span class="hl-label">Real Projects</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-lightbulb"></i></div>
+              <div>
+                <span class="hl-number">∞</span>
+                <span class="hl-label">Curiosity</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="mailto:ardhraashtamoorthy25@gmail.com" class="btn btn-primary">
+              <span>Get In Touch</span>
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="btn btn-ghost">
+              <span>GitHub</span>
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SKILLS ============================== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-tag">My Skills</div>
+      <h2 class="section-title">
+        Tools of the <span class="highlight">Trade</span>
+      </h2>
+      <p class="section-sub">Languages and technologies I work with</p>
+
+      <div class="skills-main-grid">
+
+        <!-- Python Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-python">
+              <i class="fab fa-python"></i>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">Python</h3>
+              <span class="skc-level">Intermediate</span>
+            </div>
+            <span class="skc-pct">75%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="75" style="background: linear-gradient(90deg,#3572a5,#00d4ff);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">Data Manipulation</span>
+            <span class="stag">Scripting</span>
+            <span class="stag">AI / ML Basics</span>
+          </div>
+        </div>
+
+        <!-- C Programming Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-c">
+              <span class="c-icon-text">C</span>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">C Programming</h3>
+              <span class="skc-level">Intermediate</span>
+            </div>
+            <span class="skc-pct">70%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="70" style="background: linear-gradient(90deg,#a855f7,#ec4899);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">Systems Programming</span>
+            <span class="stag">Memory Management</span>
+            <span class="stag">Algorithms</span>
+          </div>
+        </div>
+
+        <!-- Java Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-java">
+              <i class="fab fa-java"></i>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">Java</h3>
+              <span class="skc-level">Beginner–Intermediate</span>
+            </div>
+            <span class="skc-pct">65%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="65" style="background: linear-gradient(90deg,#f89820,#ff6b35);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">OOP</span>
+            <span class="stag">Problem Solving</span>
+            <span class="stag">App Development</span>
+          </div>
+        </div>
+
+        <!-- HTML & CSS Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-python"
+              style="background: rgba(228,77,38,.15); color: #e44d26; border-color: rgba(228,77,38,.28);">
+              <i class="fab fa-html5"></i>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">HTML & CSS</h3>
+              <span class="skc-level">Advanced</span>
+            </div>
+            <span class="skc-pct">85%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="85" style="background: linear-gradient(90deg,#e44d26,#f16529);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">Responsive</span>
+            <span class="stag">UI/UX</span>
+            <span class="stag">Animations</span>
+          </div>
+        </div>
+
+        <!-- JavaScript Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-java"
+              style="background: rgba(247,223,30,.15); color: #f7df1e; border-color: rgba(247,223,30,.28);">
+              <i class="fab fa-js"></i>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">JavaScript</h3>
+              <span class="skc-level">Intermediate</span>
+            </div>
+            <span class="skc-pct">60%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="60" style="background: linear-gradient(90deg,#f7df1e,#ffeb3b);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">DOM Tech</span>
+            <span class="stag">ES6 Features</span>
+            <span class="stag">Logic</span>
+          </div>
+        </div>
+
+        <!-- SQL Card -->
+        <div class="skill-big-card glass">
+          <div class="skc-header">
+            <div class="skc-icon skc-c"
+              style="background: rgba(51,103,145,.15); color: #336791; border-color: rgba(51,103,145,.28);">
+              <i class="fas fa-database"></i>
+            </div>
+            <div class="skc-meta">
+              <h3 class="skc-name">SQL Basics</h3>
+              <span class="skc-level">Beginner</span>
+            </div>
+            <span class="skc-pct">50%</span>
+          </div>
+          <div class="skc-bar-bg">
+            <div class="skc-bar-fill" data-width="50" style="background: linear-gradient(90deg,#336791,#00d4ff);"></div>
+          </div>
+          <div class="skc-tags">
+            <span class="stag">Queries</span>
+            <span class="stag">Schemas</span>
+            <span class="stag">Databases</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft skills / other -->
+      <div class="extra-skills">
+        <h3 class="extra-skills-title">Also familiar with</h3>
+        <div class="extra-pills">
+          <span class="pill"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="pill"><i class="fas fa-database"></i> SQL Basics</span>
+          <span class="pill"><i class="fas fa-brain"></i> Problem Solving</span>
+          <span class="pill"><i class="fas fa-users"></i> Team Collaboration</span>
+          <span class="pill"><i class="fas fa-laptop-code"></i> Web Basics</span>
+          <span class="pill"><i class="fas fa-project-diagram"></i> DSA Fundamentals</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PROJECTS ============================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-tag">My Work</div>
+      <h2 class="section-title">
+        Featured <span class="highlight">Projects</span>
+      </h2>
+      <p class="section-sub">Things I've built with passion and purpose</p>
+
+      <div class="projects-grid">
+
+        <!-- Care4HIV -->
+        <div class="proj-card glass" data-tilt>
+          <div class="proj-glow"></div>
+          <div class="proj-visual pv-hiv">
+            <div class="proj-vis-icon"><i class="fas fa-heart-pulse"></i></div>
+            <div class="proj-vis-label">Health & Awareness</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-num">01</div>
+              <div class="proj-links-row">
+                <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="proj-icon-link"
+                  title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="proj-icon-link" title="View Project">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="proj-title">Care4HIV</h3>
+            <p class="proj-desc">
+              A project focused on improving awareness, care, and support systems related to HIV — combining technology
+              with compassion to reach those who need it most.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Health Tech</span>
+              <span class="ptag">Social Impact</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Little Learning App -->
+        <div class="proj-card glass" data-tilt>
+          <div class="proj-glow"></div>
+          <div class="proj-visual pv-learn">
+            <div class="proj-vis-icon"><i class="fas fa-child-reaching"></i></div>
+            <div class="proj-vis-label">EdTech</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-num">02</div>
+              <div class="proj-links-row">
+                <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="proj-icon-link"
+                  title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="proj-icon-link" title="View Project">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="proj-title">Little Learning App</h3>
+            <p class="proj-desc">
+              An educational application designed to help children learn basic concepts through interactive, engaging
+              features — making learning fun and accessible.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Java</span>
+              <span class="ptag">EdTech</span>
+              <span class="ptag">Interactive UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agri Vision AI -->
+        <div class="proj-card glass" data-tilt>
+          <div class="proj-glow"></div>
+          <div class="proj-visual pv-agri">
+            <div class="proj-vis-icon"><i class="fas fa-seedling"></i></div>
+            <div class="proj-vis-label">AI & Agriculture</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-num">03</div>
+              <div class="proj-links-row">
+                <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="proj-icon-link"
+                  title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="proj-icon-link" title="View Project">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="proj-title">Agri Vision AI</h3>
+            <p class="proj-desc">
+              An AI-based agriculture solution that helps farmers with smart insights and farming assistance — bridging
+              the gap between traditional farming and modern technology.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">AI / ML</span>
+              <span class="ptag">AgriTech</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Web App -->
+        <div class="proj-card glass" data-tilt>
+          <div class="proj-glow"></div>
+          <div class="proj-visual pv-learn" style="background:#13111c;">
+            <div class="proj-vis-icon" style="color:var(--rose);"><i class="fas fa-layer-group"></i></div>
+            <div class="proj-vis-label">Web Development</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <div class="proj-num">04</div>
+              <div class="proj-links-row">
+                <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="proj-icon-link"
+                  title="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="proj-icon-link" title="View Project">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="proj-title">Developer Portfolio</h3>
+            <p class="proj-desc">
+              A visually stunning, highly interactive personal portfolio website built with modern web technologies,
+              featuring custom animations, glassmorphism UI, and responsive design.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">HTML/CSS</span>
+              <span class="ptag">JavaScript</span>
+              <span class="ptag">GSAP</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="projects-cta">
+        <p>Want to see more?</p>
+        <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fab fa-github"></i>
+          <span>View All on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTACT ============================== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">
+        Let's <span class="highlight">Connect</span>
+      </h2>
+      <p class="section-sub">Have a project idea or just want to say hi? I'd
+        love to hear from you!</p>
+
+      <div class="contact-grid">
+        <!-- Info Card -->
+        <div class="contact-info-card glass">
+          <div class="cic-header">
+            <div class="cic-avatar">
+              <img src="profile.png" alt="Ardhra" />
+            </div>
+            <div>
+              <h3 class="cic-name">Ardhra Ashtamoorthy KM</h3>
+              <p class="cic-role">Student & Aspiring Developer</p>
+            </div>
+          </div>
+          <p class="cic-bio">I'm always excited to collaborate on interesting projects, discuss new ideas, or simply
+            connect with fellow developers and tech enthusiasts!</p>
+
+          <div class="cic-details">
+            <a href="mailto:ardhraashtamoorthy25@gmail.com" class="cid-item">
+              <div class="cid-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="cid-label">Email</span>
+                <span class="cid-value">ardhraashtamoorthy25@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/ardhra-ashtamoorthy-km-438892356" target="_blank" rel="noopener"
+              class="cid-item">
+              <div class="cid-icon cid-li"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="cid-label">LinkedIn</span>
+                <span class="cid-value">ardhra-ashtamoorthy-km</span>
+              </div>
+            </a>
+            <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="cid-item">
+              <div class="cid-icon cid-gh"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="cid-label">GitHub</span>
+                <span class="cid-value">Ardhra-123</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="cic-socials">
+            <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="cs-btn" title="GitHub"><i
+                class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ardhra-ashtamoorthy-km-438892356" target="_blank" rel="noopener"
+              class="cs-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:ardhraashtamoorthy25@gmail.com" class="cs-btn" title="Email"><i
+                class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form glass" novalidate>
+            <div class="form-row">
+              <div class="form-group float-label">
+                <input type="text" id="fName" name="name" class="f-input" placeholder=" " required />
+                <label for="fName" class="f-label">Your Name</label>
+                <span class="f-line"></span>
+              </div>
+              <div class="form-group float-label">
+                <input type="email" id="fEmail" name="email" class="f-input" placeholder=" " required />
+                <label for="fEmail" class="f-label">Your Email</label>
+                <span class="f-line"></span>
+              </div>
+            </div>
+            <div class="form-group float-label">
+              <input type="text" id="fSubject" name="subject" class="f-input" placeholder=" " required />
+              <label for="fSubject" class="f-label">Subject</label>
+              <span class="f-line"></span>
+            </div>
+            <div class="form-group float-label">
+              <textarea id="fMessage" name="message" class="f-input f-textarea" placeholder=" " rows="5"
+                required></textarea>
+              <label for="fMessage" class="f-label">Your Message</label>
+              <span class="f-line"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              <span id="btnLabel">Send Message</span>
+              <i class="fas fa-paper-plane" id="btnIcon"></i>
+            </button>
+          </form>
+
+          <!-- Success -->
+          <div class="form-success-overlay" id="successOverlay">
+            <svg class="success-svg" viewBox="0 0 52 52">
+              <circle class="success-circle" cx="26" cy="26" r="25" fill="none" />
+              <path class="success-tick" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+            </svg>
+            <h3 class="success-heading">Message Sent! 🎉</h3>
+            <p class="success-sub">Thank you, Ardhra will get back to you soon.</p>
+            <button class="btn btn-ghost" id="resetFormBtn">Send Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer id="footer">
+    <div class="footer-top-glow"></div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:1.3rem;margin-bottom:10px;">
+            <span class="logo-accent">&lt;</span>Ardhra<span class="logo-accent">/&gt;</span>
+          </div>
+          <p class="footer-tagline">Building the future, one commit at a time.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact">Open to Opportunities</a>
+        </nav>
+        <div class="footer-socials">
+          <a href="https://github.com/Ardhra-123" target="_blank" rel="noopener" class="f-social"><i
+              class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/ardhra-ashtamoorthy-km-438892356" target="_blank" rel="noopener"
+            class="f-social"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:ardhraashtamoorthy25@gmail.com" class="f-social"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span class="highlight-inline">Ardhra Ashtamoorthy KM</span>. Crafted with <span
+            class="heart">♥</span> and curiosity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
